@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # Confidential Kimi K3.1 Pro
 
 Confidential serving configuration for `moonshotai/Kimi-K3.1-Pro` with vLLM.
